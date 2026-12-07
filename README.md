@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Hey, I'm Daffa! 👋
 
@@ -6,225 +6,94 @@
 
 **Informatics Student | Aspiring Software Developer**
 
-*Learning, building, and figuring things out one project at a time.*
+*Learning, building, and improving one project at a time.*
 
+[![GitHub](https://img.shields.io/badge/GitHub-ProxyNotFound-181717?style=flat-square&logo=github)](https://github.com/ProxyNotFound)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:daffaarrazy2007@gmail.com)
 
-\
-
-
-\</div>
-
----
-
-## 👨‍💻 About Me
-
-Hi! I'm Muhammad Daffa' Arrazy, a third-semester Informatics student from Indonesia 🇮🇩.
-
-I'm interested in software development, computer networks, and exploring how technology works behind the scenes.
-
-Currently, I'm building my foundation through university coursework, personal projects, and hands-on experiments. I enjoy learning new technologies, solving problems, and turning ideas into something useful.
-
-```yaml
-username: ProxyNotFound
-role: Informatics Undergraduate
-semester: 3
-location: Indonesia
-
-currently_learning:
-  - Python & Java
-  - Web Development
-  - Database Management
-  - Computer Networking
-  - Software Engineering
-
-interested_in:
-  - Software Development
-  - Cybersecurity
-  - Ethical Hacking
-  - System Administration
-```
-
-> Always curious, always learning. Still a work in progress, just like my code.
+</div>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### 👨‍💻 About Me
 
-Technologies I've worked with, explored, or am currently learning.
+I'm a third-semester Informatics student from Indonesia 🇮🇩, interested in software development, computer networks, and cybersecurity.
 
-### Programming Languages
+Currently learning through university coursework, personal projects, and hands-on experiments.
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,html,css,js&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,html,css,js\&theme=dark)" />
-\</p>
+- 🌱 Learning **Python, Java, Web Development & Networking**
+- 🔐 Interested in **Cybersecurity & Ethical Hacking**
+- 💡 Enjoy building applications and exploring new technologies.
+- ⚡ Fun fact: `404: Limits Not Found`
 
-### Frameworks & Libraries
+### 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,vue,bootstrap&theme=dark](https://skillicons.dev/icons?i=django,vue,bootstrap\&theme=dark)" />
-\</p>
+<div align="center">
 
-### Database, Development & Tools
+**Languages**
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,unity&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,unity\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js&theme=dark" alt="Python Java C++ HTML CSS JavaScript" />
 
----
+**Frameworks & Tools**
 
-## 🚀 Featured Projects
+<img src="https://skillicons.dev/icons?i=django,vue,bootstrap,mysql,git,github,vscode,linux,unity&theme=dark" alt="Django Vue Bootstrap MySQL Git GitHub VS Code Linux Unity" />
 
-A few projects from my learning and development journey.
+</div>
 
-\<table> \<tr> \<td width="50%"> \<h3>🌊 Flowize\</h3>
+### 🚀 Featured Projects
 
-A simple daily cashbook application for managing income, expenses, and financial records.
+| Project | Description | Status |
+|:---|:---|:---:|
+| [🌊 Flowize](https://github.com/ProxyNotFound/flowize-project) | Daily cashbook application | 🟡 On Progress |
+| [⬆️ Ascend](https://github.com/ProxyNotFound/ascend-project) | Personal productivity application | 🟡 On Progress |
+| [🌌 Orion RPG](https://github.com/ProxyNotFound/orion-game-project) | Single-player dungeon RPG | 🟡 On Progress |
+| [💻 Dev Portfolio](https://github.com/ProxyNotFound/dev-portfolio) | Personal developer portfolio | 🟡 On Progress |
 
-**Tech:** Django • Vue • Database
+### 📂 All Repositories
 
-**Status:** 🟡 On Progress
+| Repository | Description | Status |
+|:---|:---|:---:|
+| [dev-portfolio](https://github.com/ProxyNotFound/dev-portfolio) | Personal portfolio | 🟡 |
+| [clarity-project](https://github.com/ProxyNotFound/clarity-project) | Web project | 🟡 |
+| [object-oriented-programming](https://github.com/ProxyNotFound/object-oriented-programming) | Java OOP | 📚 |
+| [data-structure](https://github.com/ProxyNotFound/data-structure) | Data structures | 📚 |
+| [operating-system](https://github.com/ProxyNotFound/operating-system) | Operating systems | 📚 |
+| [software-engineering](https://github.com/ProxyNotFound/software-engineering) | Software engineering | 📚 |
+| [ojs-feature-modifications](https://github.com/ProxyNotFound/ojs-feature-modifications) | OJS modifications | 🟡 |
+| [uts-oop](https://github.com/ProxyNotFound/uts-oop) | Java OOP examination | 📚 |
+| [uts-data-structure](https://github.com/ProxyNotFound/uts-data-structure) | Data structures examination | 📚 |
+| [staruml-crack](https://github.com/ProxyNotFound/staruml-crack) | JavaScript experiment | 🟡 |
+| [case-study-project](https://github.com/ProxyNotFound/case-study-project) | Case study | 🟡 |
+| [orion-game-project](https://github.com/ProxyNotFound/orion-game-project) | RPG game project | 🟡 |
+| [ai-academy-dicoding](https://github.com/ProxyNotFound/ai-academy-dicoding) | AI learning | 📚 |
+| [flowize-project](https://github.com/ProxyNotFound/flowize-project) | Cashbook application | 🟡 |
+| [ascend-project](https://github.com/ProxyNotFound/ascend-project) | Productivity application | 🟡 |
+| [dicoding-bootcamp-fullstack](https://github.com/ProxyNotFound/dicoding-bootcamp-fullstack) | Full-stack bootcamp | 📚 |
+| [fit-ctf-competition](https://github.com/ProxyNotFound/fit-ctf-competition) | CTF competition | 🟡 |
+| [friendship-diagnostic](https://github.com/ProxyNotFound/friendship-diagnostic) 🔒 | Private project | 🟡 |
+| [algorithms-programming](https://github.com/ProxyNotFound/algorithms-programming) | Algorithms practice | 📚 |
+| [final-project-algorithms](https://github.com/ProxyNotFound/final-project-algorithms) | Algorithm final project | 📚 |
 
-\<a href="[https://github.com/ProxyNotFound/flowize-project](https://github.com/ProxyNotFound/flowize-project)">Explore Project →\</a>
+<sub>🟡 On Progress &nbsp; • &nbsp; 📚 Coursework &nbsp; • &nbsp; 🔒 Private</sub>
 
-\</td>
-\<td width="50%">
-\<h3>⬆️ Ascend\</h3>
+### 📊 GitHub Statistics
 
-A productivity application concept focused on personal growth, task management, and continuous improvement.
+<div align="center">
 
-**Tech:** Web Development • Database
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" alt="GitHub Statistics" />
 
-**Status:** 🟡 On Progress
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-\<a href="[https://github.com/ProxyNotFound/ascend-project](https://github.com/ProxyNotFound/ascend-project)">Explore Project →\</a>
-
-\</td> \</tr> \<tr> \<td width="50%"> \<h3>🌌 Orion RPG\</h3>
-
-A single-player RPG dungeon adventure featuring a hunter exploring increasingly challenging dungeons.
-
-**Tech:** Game Development • Unity
-
-**Status:** 🟡 On Progress
-
-\<a href="[https://github.com/ProxyNotFound/orion-game-project](https://github.com/ProxyNotFound/orion-game-project)">Explore Project →\</a>
-
-\</td>
-\<td width="50%">
-\<h3>💻 Developer Portfolio\</h3>
-
-My personal portfolio website to showcase projects, technical skills, and development progress.
-
-**Tech:** HTML • CSS • JavaScript
-
-**Status:** 🟡 On Progress
-
-\<a href="[https://github.com/ProxyNotFound/dev-portfolio](https://github.com/ProxyNotFound/dev-portfolio)">Explore Project →\</a>
-
-\</td>
-\</tr>
-\</table>
+</div>
 
 ---
 
-## 📂 Repository Collection
+<div align="center">
 
-A collection of my university assignments, programming exercises, experiments, and personal projects.
+**Thanks for stopping by!** 👋
 
-\<details open> \<summary>\<b>🌐 Web Development & Personal Projects\</b>\</summary>
+*Keep learning. Keep building. Keep improving.*
 
-| Repository                                                                                  | Description                      |     Status     |
-| :------------------------------------------------------------------------------------------ | :------------------------------- | :------------: |
-| [dev-portfolio](https://github.com/ProxyNotFound/dev-portfolio)                             | Personal developer portfolio     | 🟡 On Progress |
-| [clarity-project](https://github.com/ProxyNotFound/clarity-project)                         | Web development project          | 🟡 On Progress |
-| [flowize-project](https://github.com/ProxyNotFound/flowize-project)                         | Daily cashbook application       | 🟡 On Progress |
-| [ascend-project](https://github.com/ProxyNotFound/ascend-project)                           | Productivity application concept | 🟡 On Progress |
-| [dicoding-bootcamp-fullstack](https://github.com/ProxyNotFound/dicoding-bootcamp-fullstack) | Full-stack development bootcamp  |  📚 Coursework |
-| [ojs-feature-modifications](https://github.com/ProxyNotFound/ojs-feature-modifications)     | OJS feature modifications        | 🟡 On Progress |
-| [friendship-diagnostic](https://github.com/ProxyNotFound/friendship-diagnostic) 🔒          | Private JavaScript project       | 🟡 On Progress |
+`404: Limits Not Found` 🚀
 
-\</details>
-
-\<details> \<summary>\<b>☕ Java & Object-Oriented Programming\</b>\</summary>
-
-| Repository                                                                                  | Description                             |     Status    |
-| :------------------------------------------------------------------------------------------ | :-------------------------------------- | :-----------: |
-| [object-oriented-programming](https://github.com/ProxyNotFound/object-oriented-programming) | Java OOP concepts and practice          | 📚 Coursework |
-| [uts-oop](https://github.com/ProxyNotFound/uts-oop)                                         | Object-oriented programming examination | 📚 Coursework |
-
-\</details>
-
-\<details> \<summary>\<b>🐍 Python, Algorithms & Data Structures\</b>\</summary>
-
-| Repository                                                                            | Description                           |     Status     |
-| :------------------------------------------------------------------------------------ | :------------------------------------ | :------------: |
-| [data-structure](https://github.com/ProxyNotFound/data-structure)                     | Data structures and algorithms        |  📚 Coursework |
-| [uts-data-structure](https://github.com/ProxyNotFound/uts-data-structure)             | Data structures practical examination |  📚 Coursework |
-| [algorithms-programming](https://github.com/ProxyNotFound/algorithms-programming)     | Algorithm and programming exercises   |  📚 Coursework |
-| [final-project-algorithms](https://github.com/ProxyNotFound/final-project-algorithms) | Final algorithm programming project   |  📚 Coursework |
-| [fit-ctf-competition](https://github.com/ProxyNotFound/fit-ctf-competition)           | CTF competition project               | 🟡 On Progress |
-
-\</details>
-
-\<details> \<summary>\<b>🧩 Other Coursework & Experiments\</b>\</summary>
-
-| Repository                                                                    | Description                     |     Status     |
-| :---------------------------------------------------------------------------- | :------------------------------ | :------------: |
-| [operating-system](https://github.com/ProxyNotFound/operating-system)         | Operating systems coursework    |  📚 Coursework |
-| [software-engineering](https://github.com/ProxyNotFound/software-engineering) | Software engineering coursework |  📚 Coursework |
-| [staruml-crack](https://github.com/ProxyNotFound/staruml-crack)               | JavaScript experiment           | 🟡 On Progress |
-| [case-study-project](https://github.com/ProxyNotFound/case-study-project)     | Case study project              | 🟡 On Progress |
-| [ai-academy-dicoding](https://github.com/ProxyNotFound/ai-academy-dicoding)   | AI Academy learning project     |  📚 Coursework |
-
-\</details>
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ProxyNotFound\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=ProxyNotFound&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ProxyNotFound\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🌱 What I'm Focusing On
-
-- Improving my Python and Java programming skills.
-- Building full-stack web applications.
-- Understanding databases and backend development.
-- Exploring computer networks and system administration.
-- Learning the fundamentals of cybersecurity and ethical hacking.
-- Developing personal projects beyond university assignments.
-
----
-
-## 🎧 A Little Beyond Coding
-
-When I'm not coding, you might find me:
-
-- 🎵 Listening to music.
-- 🎮 Playing games, especially RPGs.
-- 📚 Exploring new ideas and technologies.
-- 💡 Thinking about the next project to build.
-
----
-
-\<div align="center">
-
-### Thanks for visiting my profile! 👋
-
-*Every project is a step forward. Every bug is another lesson.*
-
-### `404: Limits Not Found`
-
-**Keep learning. Keep building. Keep improving.**
-
-\</div>
+</div>
