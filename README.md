@@ -16,8 +16,8 @@ X-Status: proxy not found, developer found
 </p>
 
 <p align="center">
-  <a href="mailto:daffaarrazy2007@gmail.com"><img src="https://img.shields.io/badge/Email-daffaarrazy2007%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white&labelColor=0A192F" alt="Email"></a>
-  <a href="https://github.com/ProxyNotFound"><img src="https://img.shields.io/badge/GitHub-ProxyNotFound-22D3EE?style=flat-square&logo=github&logoColor=white&labelColor=0A192F" alt="GitHub ProxyNotFound"></a>
+  <a href="mailto:daffaarrazy2007@gmail.com"><img src="./assets/email.svg" alt="Email"></a>
+  <a href="https://github.com/ProxyNotFound"><img src="./assets/github-proxynotfound.svg" alt="GitHub ProxyNotFound"></a>
 </p>
 
 <p align="center">
@@ -54,12 +54,12 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
   <tr>
     <td width="50%" align="center" valign="top">
       <sub>PRIMARY LANGUAGE · 01</sub><br><br>
-      <img src="https://img.shields.io/badge/PYTHON-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="36"><br><br>
+      <img src="./assets/python.svg" alt="Python" height="36"><br><br>
       Algorithms, programming fundamentals,<br>and backend development.
     </td>
     <td width="50%" align="center" valign="top">
       <sub>PRIMARY LANGUAGE · 02</sub><br><br>
-      <img src="https://img.shields.io/badge/JAVA-0891B2?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="36"><br><br>
+      <img src="./assets/java.svg" alt="Java" height="36"><br><br>
       Object-oriented programming<br>and application development.
     </td>
   </tr>
@@ -69,56 +69,56 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
   <tr>
     <td width="24%"><b>Also coding in</b></td>
     <td>
-      <img src="https://img.shields.io/badge/JavaScript-0A192F?style=flat-square&logo=javascript&logoColor=22D3EE" alt="JavaScript">
-      <img src="https://img.shields.io/badge/PHP-0A192F?style=flat-square&logo=php&logoColor=22D3EE" alt="PHP">
-      <img src="https://img.shields.io/badge/HTML-0A192F?style=flat-square&logo=html5&logoColor=22D3EE" alt="HTML">
-      <img src="https://img.shields.io/badge/CSS-0A192F?style=flat-square&logo=css&logoColor=22D3EE" alt="CSS">
-      <img src="https://img.shields.io/badge/C%2B%2B-0A192F?style=flat-square&logo=cplusplus&logoColor=22D3EE" alt="C++">
+      <img src="./assets/javascript.svg" alt="JavaScript">
+      <img src="./assets/php.svg" alt="PHP">
+      <img src="./assets/html.svg" alt="HTML">
+      <img src="./assets/css.svg" alt="CSS">
+      <img src="./assets/cpp.svg" alt="C++">
     </td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Django-0A192F?style=flat-square&logo=django&logoColor=22D3EE" alt="Django">
+      <img src="./assets/django.svg" alt="Django">
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Vue.js-0A192F?style=flat-square&logo=vuedotjs&logoColor=22D3EE" alt="Vue.js">
-      <img src="https://img.shields.io/badge/HTML-0A192F?style=flat-square&logo=html5&logoColor=22D3EE" alt="HTML">
-      <img src="https://img.shields.io/badge/CSS-0A192F?style=flat-square&logo=css&logoColor=22D3EE" alt="CSS">
-      <img src="https://img.shields.io/badge/JavaScript-0A192F?style=flat-square&logo=javascript&logoColor=22D3EE" alt="JavaScript">
+      <img src="./assets/vue-js.svg" alt="Vue.js">
+      <img src="./assets/html.svg" alt="HTML">
+      <img src="./assets/css.svg" alt="CSS">
+      <img src="./assets/javascript.svg" alt="JavaScript">
     </td>
   </tr>
   <tr>
     <td><b>Database</b></td>
     <td>
-      <img src="https://img.shields.io/badge/MySQL-0A192F?style=flat-square&logo=mysql&logoColor=22D3EE" alt="MySQL">
-      <img src="https://img.shields.io/badge/MariaDB-0A192F?style=flat-square&logo=mariadb&logoColor=22D3EE" alt="MariaDB">
-      <img src="https://img.shields.io/badge/PostgreSQL-0A192F?style=flat-square&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/MongoDB-0A192F?style=flat-square&logo=mongodb&logoColor=22D3EE" alt="MongoDB">
+      <img src="./assets/mysql.svg" alt="MySQL">
+      <img src="./assets/mariadb.svg" alt="MariaDB">
+      <img src="./assets/postgresql.svg" alt="PostgreSQL">
+      <img src="./assets/mongodb.svg" alt="MongoDB">
     </td>
   </tr>
   <tr>
     <td><b>Version Control</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-0A192F?style=flat-square&logo=git&logoColor=22D3EE" alt="Git">
-      <img src="https://img.shields.io/badge/GitHub-0A192F?style=flat-square&logo=github&logoColor=22D3EE" alt="GitHub">
+      <img src="./assets/git.svg" alt="Git">
+      <img src="./assets/github.svg" alt="GitHub">
     </td>
   </tr>
   <tr>
     <td><b>Dev Tools</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Visual_Studio_Code-0A192F?style=flat-square" alt="Visual Studio Code">
-      <img src="https://img.shields.io/badge/Antigravity-0A192F?style=flat-square" alt="Antigravity">
-      <img src="https://img.shields.io/badge/Code%3A%3ABlocks-0A192F?style=flat-square" alt="Code::Blocks">
+      <img src="./assets/visual-studio-code.svg" alt="Visual Studio Code">
+      <img src="./assets/antigravity.svg" alt="Antigravity">
+      <img src="./assets/code-blocks.svg" alt="Code::Blocks">
     </td>
   </tr>
   <tr>
     <td><b>Game Dev</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Unity-0A192F?style=flat-square&logo=unity&logoColor=22D3EE" alt="Unity">
+      <img src="./assets/unity.svg" alt="Unity">
     </td>
   </tr>
 </table>
@@ -134,24 +134,24 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ProxyNotFound/flowize-project">Flowize ↗</a></h3>
       <p>Daily cashbook application for managing income, expenses, and financial records.</p>
-      <img src="https://img.shields.io/badge/status-On_Progress-2563EB?style=flat-square&labelColor=0A192F" alt="Status: On Progress">
+      <img src="./assets/status-on-progress.svg" alt="Status: On Progress">
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ProxyNotFound/ascend-project">Ascend ↗</a></h3>
       <p>Personal productivity system for task management and personal development.</p>
-      <img src="https://img.shields.io/badge/status-On_Progress-2563EB?style=flat-square&labelColor=0A192F" alt="Status: On Progress">
+      <img src="./assets/status-on-progress.svg" alt="Status: On Progress">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ProxyNotFound/orion-game-project">Orion RPG ↗</a></h3>
       <p>Single-player dungeon RPG featuring a hunter exploring increasingly challenging dungeons.</p>
-      <img src="https://img.shields.io/badge/status-On_Progress-2563EB?style=flat-square&labelColor=0A192F" alt="Status: On Progress">
+      <img src="./assets/status-on-progress.svg" alt="Status: On Progress">
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ProxyNotFound/clarity-project">CLARITY ↗</a></h3>
       <p>Course Lab Assistant, Roster &amp; Integrated Task System.</p>
-      <img src="https://img.shields.io/badge/status-On_Progress-2563EB?style=flat-square&labelColor=0A192F" alt="Status: On Progress">
+      <img src="./assets/status-on-progress.svg" alt="Status: On Progress">
     </td>
   </tr>
 </table>
@@ -161,10 +161,6 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
 <!-- ============ TELEMETRY ============ -->
 
 ### ◆ `GET /telemetry`
-
-<p align="center">
-  <a href="https://github.com/ProxyNotFound?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FProxyNotFound&query=%24.public_repos&label=Public%20Repositories&style=flat-square&color=2563EB&labelColor=0A192F" alt="Public repositories"></a>
-</p>
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=ProxyNotFound&show_icons=true&include_all_commits=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=0A192F&title_color=22D3EE&text_color=CBD5E1&icon_color=3B82F6&border_color=1E3A5F" alt="GitHub Stats" height="170">
