@@ -107,15 +107,6 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
     </td>
   </tr>
-  <tr>
-    <td><b>Dev Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC.svg?style=flat-square" alt="Visual Studio Code">
-      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square" alt="Antigravity">
-      <img src="https://img.shields.io/badge/Code%3A%3ABlocks-41AD48?style=flat-square" alt="Code::Blocks">
-    </td>
-  </tr>
-  <tr>
     <td><b>Game Dev</b></td>
     <td>
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
