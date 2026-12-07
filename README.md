@@ -55,19 +55,19 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
     <td width="50%" align="center" valign="top">
       <sub>PRIMARY LANGUAGE · 01</sub><br><br>
       <img src="https://img.shields.io/badge/PYTHON-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="36"><br><br>
-      Algorithms, programming fundamentals,<br>and backend development.
+      Algorithms, programming fundamentals, and backend development.
     </td>
     <td width="50%" align="center" valign="top">
       <sub>PRIMARY LANGUAGE · 02</sub><br><br>
       <img src="https://img.shields.io/badge/JAVA-0891B2?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="36"><br><br>
-      Object-oriented programming<br>and application development.
+      Object-oriented programming and application development.
     </td>
   </tr>
 </table>
 
 <table width="100%">
   <tr>
-    <td width="24%"><b>Also coding in</b></td>
+    <td width="24%"><b>Others</b></td>
     <td>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
@@ -110,7 +110,7 @@ I enjoy learning new technologies, experimenting with ideas, and turning concept
   <tr>
     <td><b>Dev Tools</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square" alt="Visual Studio Code">
+      <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC.svg?style=flat-square" alt="Visual Studio Code">
       <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square" alt="Antigravity">
       <img src="https://img.shields.io/badge/Code%3A%3ABlocks-41AD48?style=flat-square" alt="Code::Blocks">
     </td>
