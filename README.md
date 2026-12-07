@@ -1,104 +1,135 @@
 
-<div align="center">
+# ProxyNotFound
+### Muhammad Daffa' Arrazy
 
-# `ProxyNotFound`
+`INFORMATICS STUDENT` / `SOFTWARE DEVELOPMENT` / `CYBERSECURITY`
 
-**Muhammad Daffa' Arrazy**
+> Learning through code. Growing through projects.
 
-Informatics Student · Semester 3
-
-*Building things, breaking things, learning how things work.*
-
-[GitHub](https://github.com/ProxyNotFound) · [Email](mailto:daffaarrazy2007@gmail.com)
-
-</div>
+[GitHub Profile](https://github.com/ProxyNotFound) · [Contact](mailto:daffaarrazy2007@gmail.com)
 
 ---
 
-### // 01 — A little about me
+## 01. Developer Profile
 
-Hi! I'm an Informatics undergraduate interested in software development, networking, and cybersecurity.
+I'm an Informatics undergraduate who enjoys exploring how software works, solving problems, and building applications.
 
-- Currently learning **Python, Java, and Web Development**
-- Exploring **Backend Engineering & Network Security**
-- Interested in building useful software and experimenting with new technologies
+- Currently studying Informatics, semester 3.
+- Interested in software development and cybersecurity.
+- Exploring backend development, databases, and computer networks.
+- Learning by experimenting and building real projects.
 
-### // 02 — My toolbox
+## 02. Primary Languages
 
-**Languages**
+These are my main programming languages:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+| Language | Focus |
+|:--|:--|
+| **Python** | Backend development, algorithms, and automation |
+| **Java** | Object-oriented programming and application development |
 
-**Development**
+**Also exploring**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+`JavaScript` `HTML` `CSS` `C++`
 
-**Tools & Database**
+## 03. Development Environment
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+| Area | Tools & Technologies |
+|:--|:--|
+| Backend | Django |
+| Frontend | Vue.js, HTML, CSS |
+| Database | MySQL, MariaDB |
+| Version Control | Git, GitHub |
+| Code Editor | Visual Studio Code |
 
-### // 03 — Things I'm building
+## 04. Selected Works
 
-| Project | What it is | Progress |
-|:--|:--|:--:|
-| [Flowize](https://github.com/ProxyNotFound/flowize-project) | Daily cashbook management | 🟡 |
-| [Ascend](https://github.com/ProxyNotFound/ascend-project) | Personal productivity system | 🟡 |
-| [Orion RPG](https://github.com/ProxyNotFound/orion-game-project) | Single-player dungeon RPG | 🟡 |
+A few projects I'm currently developing and exploring.
 
-### // 04 — Repository archive
+**01 — Flowize**
+
+Daily cashbook application for recording income and expenses.
+
+`Django` `Vue.js` `Database` · 🟡 In Progress
+
+[Repository →](https://github.com/ProxyNotFound/flowize-project)
+
+**02 — Ascend**
+
+A personal productivity system designed to organize tasks and personal progress.
+
+`Web Development` · 🟡 In Progress
+
+[Repository →](https://github.com/ProxyNotFound/ascend-project)
+
+**03 — Orion RPG**
+
+A single-player dungeon RPG featuring a hunter progressing through increasingly challenging dungeons.
+
+`Game Development` · 🟡 In Progress
+
+[Repository →](https://github.com/ProxyNotFound/orion-game-project)
+
+---
+
+## 05. Repository Index
 
 <details>
-<summary><b>Browse my other 17 repositories</b></summary>
+<summary><b>Academic & Programming</b></summary>
 
-| Repository | Description |
-|:--|:--|
-| [clarity-project](https://github.com/ProxyNotFound/clarity-project) | Development project |
-| [object-oriented-programming](https://github.com/ProxyNotFound/object-oriented-programming) | OOP coursework |
-| [data-structure](https://github.com/ProxyNotFound/data-structure) | Data structures |
-| [operating-system](https://github.com/ProxyNotFound/operating-system) | Operating systems |
-| [software-engineering](https://github.com/ProxyNotFound/software-engineering) | Software engineering |
-| [ojs-feature-modifications](https://github.com/ProxyNotFound/ojs-feature-modifications) | OJS modifications |
-| [uts-oop](https://github.com/ProxyNotFound/uts-oop) | OOP examination |
-| [uts-data-structure](https://github.com/ProxyNotFound/uts-data-structure) | Data structures examination |
-| [staruml-crack](https://github.com/ProxyNotFound/staruml-crack) | StarUML-related repository |
-| [case-study-project](https://github.com/ProxyNotFound/case-study-project) | Case study |
-| [ai-academy-dicoding](https://github.com/ProxyNotFound/ai-academy-dicoding) | AI learning |
-| [dicoding-bootcamp-fullstack](https://github.com/ProxyNotFound/dicoding-bootcamp-fullstack) | Full-stack bootcamp |
-| [fit-ctf-competition](https://github.com/ProxyNotFound/fit-ctf-competition) | CTF competition |
-| [friendship-diagnostic](https://github.com/ProxyNotFound/friendship-diagnostic) | Private project |
-| [algorithms-programming](https://github.com/ProxyNotFound/algorithms-programming) | Algorithms |
-| [final-project-algorithms](https://github.com/ProxyNotFound/final-project-algorithms) | Algorithms final project |
+- [Object Oriented Programming](https://github.com/ProxyNotFound/object-oriented-programming)
+- [Data Structure](https://github.com/ProxyNotFound/data-structure)
+- [Algorithms Programming](https://github.com/ProxyNotFound/algorithms-programming)
+- [Final Project Algorithms](https://github.com/ProxyNotFound/final-project-algorithms)
+- [UTS OOP](https://github.com/ProxyNotFound/uts-oop)
+- [UTS Data Structure](https://github.com/ProxyNotFound/uts-data-structure)
+- [Operating System](https://github.com/ProxyNotFound/operating-system)
+- [Software Engineering](https://github.com/ProxyNotFound/software-engineering)
 
 </details>
 
-### // 05 — GitHub overview
+<details>
+<summary><b>Development & Experiments</b></summary>
 
-<div align="center">
+- [Clarity Project](https://github.com/ProxyNotFound/clarity-project)
+- [OJS Feature Modifications](https://github.com/ProxyNotFound/ojs-feature-modifications)
+- [Case Study Project](https://github.com/ProxyNotFound/case-study-project)
+- [AI Academy Dicoding](https://github.com/ProxyNotFound/ai-academy-dicoding)
+- [Dicoding Fullstack Bootcamp](https://github.com/ProxyNotFound/dicoding-bootcamp-fullstack)
+- [StarUML Repository](https://github.com/ProxyNotFound/staruml-crack)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
+</details>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
+<details>
+<summary><b>Cybersecurity & Other Projects</b></summary>
 
-![Streak](https://streak-stats.demolab.com?user=ProxyNotFound&theme=tokyonight&hide_border=true&background=0D1117)
+- [FIT CTF Competition](https://github.com/ProxyNotFound/fit-ctf-competition)
+- [Friendship Diagnostic](https://github.com/ProxyNotFound/friendship-diagnostic) — Private
 
-</div>
+</details>
+
+---
+
+## 06. GitHub Analytics
+
+**Contribution Overview**
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&icon_color=22D3EE&rank_icon=github)
+
+**Most Used Languages**
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9)
+
+**Contribution Streak**
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ProxyNotFound&hide_border=true&background=0B1220&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E)
 
 ---
 
 <div align="center">
 
-`while (learning) { keep_building(); }`
+`[ SYSTEM STATUS: CONTINUOUSLY LEARNING ]`
 
-**404 — Limits Not Found**
+**Build. Learn. Repeat.**
 
 </div>
