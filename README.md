@@ -1,4 +1,8 @@
-![ProxyNotFound](https://capsule-render.vercel.app/api?type=venom&height=145&color=0:10102B,50:172554,100:312E81&text=ProxyNotFound&fontColor=67E8F9&fontSize=42&fontAlignY=50&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20EXPLORE&descSize=11&descAlignY=75)
+![Arcade Neon Header](https://capsule-render.vercel.app/api?type=rect&color=0D0221&height=105&section=header&text=PROXYNOTFOUND&fontSize=38&fontColor=00F5FF&fontAlignY=52&stroke=FF00FF&strokeWidth=1)
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=14&duration=3000&pause=1500&color=FF4DFF&center=true&vCenter=true&width=420&height=28&lines=INSERT+COFFEE+TO+CONTINUE;BUILDING+THE+NEXT+LEVEL;CODE.+DEBUG.+REPEAT." alt="Arcade tagline">
+</p>
 
 <p align="center">
   <b>Muhammad Daffa' Arrazy</b><br>
@@ -10,8 +14,6 @@
   <a href="https://github.com/ProxyNotFound">GitHub</a> ·
   <a href="mailto:daffaarrazy2007@gmail.com">Email</a>
 </p>
-
----
 
 ## Featured Projects
 
