@@ -1,36 +1,68 @@
-![Header](https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0A192F,100:164E63&text=ProxyNotFound&fontColor=E2F3FF&fontSize=58&fontAlignY=45&desc=Building%20Ideas%20Into%20Reality&descSize=16&descAlignY=65&stroke=22D3EE&strokeWidth=1)
-
-<h3 align="center">Muhammad Daffa' Arrazy</h3>
+![ProxyNotFound](https://capsule-render.vercel.app/api?type=venom&height=145&color=0:10102B,50:172554,100:312E81&text=ProxyNotFound&fontColor=67E8F9&fontSize=42&fontAlignY=50&desc=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20EXPLORE&descSize=11&descAlignY=75)
 
 <p align="center">
-  <b>Informatics Undergraduate</b> · Surakarta, Indonesia
-  <br>
-  Aspiring Software Engineer | Exploring Cybersecurity & Software Development
+  <b>Muhammad Daffa' Arrazy</b><br>
+  Informatics Undergraduate · Surakarta, Indonesia<br>
+  Aspiring Software Engineer
 </p>
 
 <p align="center">
-  <a href="https://github.com/ProxyNotFound">
-    <img src="https://img.shields.io/badge/GitHub-ProxyNotFound-0A192F?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub">
-  </a>
-  <a href="mailto:daffaarrazy2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0A192F?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email">
-  </a>
+  <a href="https://github.com/ProxyNotFound">GitHub</a> ·
+  <a href="mailto:daffaarrazy2007@gmail.com">Email</a>
 </p>
 
 ---
 
-### `01` — About Me
+## Featured Projects
 
-I'm an Informatics undergraduate passionate about building software, exploring cybersecurity, and understanding how technology works.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · FLOWIZE</h3>
+      A daily cashbook application for managing income, expenses, balances, and financial reports.
+      <br><br>
+      <sub>Python · Django · MariaDB · Tailwind CSS</sub>
+      <br>
+      <a href="https://github.com/ProxyNotFound/flowize-project">
+        <img src="https://img.shields.io/badge/Explore-Flowize-0891B2?style=flat-square&logo=github&logoColor=white">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · ASCEND</h3>
+      An academic productivity system combining task management, schedules, habits, goals, and RPG-inspired progression.
+      <br><br>
+      <sub>Vue · TypeScript · Node.js · Express · PostgreSQL</sub>
+      <br>
+      <a href="https://github.com/ProxyNotFound/ascend-project">
+        <img src="https://img.shields.io/badge/Explore-ASCEND-7C3AED?style=flat-square&logo=github&logoColor=white">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>03 · ENIGMATA</h3>
+      A gacha probability and statistical analysis application for simulating random outcomes and tracking results.
+      <br><br>
+      <sub>Python · Django · PostgreSQL · Tailwind CSS</sub>
+      <br>
+      <a href="https://github.com/ProxyNotFound/enigmata-project">
+        <img src="https://img.shields.io/badge/Explore-ENIGMATA-0891B2?style=flat-square&logo=github&logoColor=white">
+      </a>
+    </td>
+  </tr>
+</table>
 
-- Currently learning **Software Engineering & Cybersecurity**
-- Interested in **Ethical Hacking, Networking, and Game Development**
-- Enjoy turning ideas into practical projects
-- Always learning, experimenting, and improving.
+---
 
-### `02` — Tech Stack
+## About
 
-**Languages**
+Informatics undergraduate interested in software engineering, cybersecurity, and computer networking. I enjoy building practical applications, exploring how systems work, and continuously developing my technical skills.
+
+**Interests:** Software Development · Ethical Hacking · Networking · Game Development
+
+## Languages & Technologies
+
+**Programming Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
@@ -60,54 +92,19 @@ I'm an Informatics undergraduate passionate about building software, exploring c
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
 </p>
 
-### `03` — Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/ProxyNotFound/flowize-project">Flowize</a></h3>
-      A daily cashbook management application for recording income and expenses, managing multiple cashbooks, calculating balances, and generating financial reports.
-      <br><br>
-      <sub>Python · Django · MariaDB · Tailwind CSS</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Status-In_Progress-2563EB?style=flat-square">
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/ProxyNotFound/ascend-project">ASCEND</a></h3>
-      An academic management and productivity system combining task management, scheduling, habit tracking, and goal management with lightweight RPG progression.
-      <br><br>
-      <sub>Vue.js · TypeScript · Node.js · Express · PostgreSQL</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Status-In_Progress-2563EB?style=flat-square">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🎲 <a href="https://github.com/ProxyNotFound/enigmata-project">ENIGMATA</a></h3>
-      A gacha probability and statistical analysis application designed to simulate random outcomes, analyze probability distributions, and track gacha results through data-driven insights.
-      <br><br>
-      <sub>Python · Django · PostgreSQL · Tailwind CSS</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Status-In_Progress-2563EB?style=flat-square">
-    </td>
-  </tr>
-</table>
-
-### `04` — GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&hide_rank=true&bg_color=0A192F&title_color=22D3EE&text_color=CBD5E1&icon_color=3B82F6&border_color=1E3A5F">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&langs_count=8&bg_color=0A192F&title_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ProxyNotFound&background=0A192F&border=1E3A5F&stroke=1E3A5F&ring=2563EB&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B">
-</p>
-
 ---
 
+## GitHub Activity
+
 <p align="center">
-  <i>"Stay curious. Keep building. Never stop learning."</i>
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0A192F,50:22D3EE,100:0A192F">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9&icon_color=A78BFA&border_color=30363D">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&langs_count=8&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9&border_color=30363D">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ProxyNotFound&background=0D1117&border=30363D&ring=A78BFA&fire=67E8F9&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E">
+</p>
+
+<p align="center">
+  <sub>Always learning. Always building.</sub>
 </p>
