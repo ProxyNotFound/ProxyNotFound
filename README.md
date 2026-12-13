@@ -4,34 +4,37 @@
 
 **INFORMATICS STUDENT | ASPIRING SOFTWARE ENGINEER**
 
-> Welcome to my digital arcade!
+> WELCOME TO MY GITHUB PROFILE!
 >
 > Exploring code, building systems, and turning ideas into reality.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ProxyNotFound-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
+[![GitHub](https://img.shields.io/badge/GITHUB-ProxyNotFound-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
 ![Status](https://img.shields.io/badge/STATUS-LEARNING-00F5D4?style=for-the-badge)
 
 ---
 
-## 👾 PLAYER PROFILE
+## 💜 PLAYER INFORMATION
 
 ```text
-╔══════════════════════════════════════╗
-║           PLAYER INFORMATION         ║
-╠══════════════════════════════════════╣
-║  NAME      : Muhammad Daffa' Arrazy  ║
-║  CLASS     : Informatics Student     ║
-║  ROLE      : Aspiring Software Eng.  ║
-║  LEVEL     : 03                      ║
-║  STATUS    : EXPLORING               ║
-╚══════════════════════════════════════╝
+╔══════════════════════════════════════════╗
+║          ✦ PLAYER INFORMATION ✦          ║
+╠══════════════════════════════════════════╣
+║                                          ║
+║  PLAYER NAME : Muhammad Daffa' Arrazy    ║
+║  USERNAME    : ProxyNotFound             ║
+║  CLASS       : INFORMATICS STUDENT       ║
+║  ROLE        : ASPIRING SOFTWARE ENGINEER║
+║  LEVEL       : 03                        ║
+║  STATUS      : EXPLORING                 ║
+║                                          ║
+╚══════════════════════════════════════════╝
 ```
 
-- 🎯 Interested in Software Engineering and System Development.
-- 🔐 Exploring Cybersecurity and Ethical Hacking.
-- 🌐 Interested in Networking and Web Development.
-- 🎮 Enjoy Game Development and RPG concepts.
-- 🚀 Always learning, experimenting, and building new things.
+- 🎯 Software Engineering & System Development
+- 🔐 Cybersecurity & Ethical Hacking
+- 🌐 Networking & Web Development
+- 🎮 Game Development
+- 🚀 Learning, experimenting, and building new things.
 
 ---
 
@@ -45,7 +48,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
 ![C++](https://img.shields.io/badge/C++-B5179E?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-**🧩 Frameworks & Libraries**
+**🧩 Frameworks & UI Libraries**
 
 ![Django](https://img.shields.io/badge/Django-00C896?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-00B4D8?style=for-the-badge&logo=react&logoColor=111827)
@@ -59,7 +62,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4361EE?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-39D353?style=for-the-badge&logo=mongodb&logoColor=111827)
 
-**🛠️ Tools & Platforms**
+**🛠️ Development Tools & Platforms**
 
 ![VS Code](https://img.shields.io/badge/VS_Code-4361EE?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-9D4EDD?style=for-the-badge&logo=google&logoColor=white)
@@ -70,7 +73,7 @@
 
 ---
 
-## 🏆 HIGH SCORE — FEATURED PROJECTS
+## 🏆 FEATURED REPOSITORIES
 
 | PROJECT | DESCRIPTION |
 |:---|:---|
@@ -82,7 +85,7 @@
 
 ---
 
-## 📊 ARCADE SCOREBOARD
+## 📊 GITHUB STATISTICS
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF00FF&icon_color=00F5D4&text_color=FFFFFF)
 
@@ -90,21 +93,21 @@
 
 ---
 
-## 🌐 PLAYER CONNECTION
+## 🌐 GITHUB CONNECTION
 
-[![GitHub](https://img.shields.io/badge/GitHub-PLAY_WITH_ME-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
-[![Email](https://img.shields.io/badge/Email-SEND_MESSAGE-FF006E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffaarrazy2007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-VISIT_MY_PROFILE-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
+[![Email](https://img.shields.io/badge/EMAIL-SEND_MESSAGE-FF006E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffaarrazy2007@gmail.com)
 
 ---
 
 ```text
-╔══════════════════════════════════════╗
-║             GAME IN PROGRESS         ║
-║                                      ║
-║       LEARN  •  BUILD  •  REPEAT     ║
-║                                      ║
-║          INSERT COIN TO CONTINUE     ║
-╚══════════════════════════════════════╝
+╔══════════════════════════════════════════╗
+║             PROFILE IN PROGRESS          ║
+║                                          ║
+║          CODE  •  CREATE  •  IMPROVE     ║
+║                                          ║
+║            MORE REPOS COMING SOON        ║
+╚══════════════════════════════════════════╝
 ```
 
-**Thanks for visiting my arcade. See you in the next commit!** 👾
+**Thanks for visiting my GitHub profile. See you in the next commit!** 👾
