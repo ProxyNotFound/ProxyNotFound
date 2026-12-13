@@ -1,108 +1,110 @@
-![ProxyNotFound Arcade Logo](https://capsule-render.vercel.app/api?type=rect&height=120&color=0B0B18&text=ProxyNotFound&fontSize=38&fontColor=00F5FF&fontAlignY=48&desc=PLAYER%201%20%7C%20SOFTWARE%20DEVELOPER&descSize=10&descColor=FF4DFF&descAlignY=76&stroke=00F5FF&strokeWidth=1)
+# 🕹️ ProxyNotFound.exe
 
-<p align="center">
-  <b>Muhammad Daffa' Arrazy</b><br>
-  Informatics Undergraduate · Surakarta, Indonesia<br>
-  Aspiring Software Engineer
-</p>
+### PLAYER 01 — Muhammad Daffa' Arrazy
 
-<p align="center">
-  <a href="https://github.com/ProxyNotFound">GitHub</a> ·
-  <a href="mailto:daffaarrazy2007@gmail.com">Email</a>
-</p>>
+**INFORMATICS STUDENT | ASPIRING SOFTWARE ENGINEER**
 
-## Featured Projects
+> Welcome to my digital arcade!
+>
+> Exploring code, building systems, and turning ideas into reality.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · FLOWIZE</h3>
-      A daily cashbook application for managing income, expenses, balances, and financial reports.
-      <br><br>
-      <sub>Python · Django · MariaDB · Tailwind CSS</sub>
-      <br>
-      <a href="https://github.com/ProxyNotFound/flowize-project">
-        <img src="https://img.shields.io/badge/Explore-Flowize-0891B2?style=flat-square&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · ASCEND</h3>
-      An academic productivity system combining task management, schedules, habits, goals, and RPG-inspired progression.
-      <br><br>
-      <sub>Vue · TypeScript · Node.js · Express · PostgreSQL</sub>
-      <br>
-      <a href="https://github.com/ProxyNotFound/ascend-project">
-        <img src="https://img.shields.io/badge/Explore-ASCEND-7C3AED?style=flat-square&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>03 · ENIGMATA</h3>
-      A gacha probability and statistical analysis application for simulating random outcomes and tracking results.
-      <br><br>
-      <sub>Python · Django · PostgreSQL · Tailwind CSS</sub>
-      <br>
-      <a href="https://github.com/ProxyNotFound/enigmata-project">
-        <img src="https://img.shields.io/badge/Explore-ENIGMATA-0891B2?style=flat-square&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-</table>
+[![GitHub](https://img.shields.io/badge/GitHub-ProxyNotFound-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
+![Status](https://img.shields.io/badge/STATUS-LEARNING-00F5D4?style=for-the-badge)
 
 ---
 
-## About
+## 👾 PLAYER PROFILE
 
-Informatics undergraduate interested in software engineering, cybersecurity, and computer networking. I enjoy building practical applications, exploring how systems work, and continuously developing my technical skills.
+```text
+╔══════════════════════════════════════╗
+║           PLAYER INFORMATION         ║
+╠══════════════════════════════════════╣
+║  NAME      : Muhammad Daffa' Arrazy  ║
+║  CLASS     : Informatics Student     ║
+║  ROLE      : Aspiring Software Eng.  ║
+║  LEVEL     : 03                      ║
+║  STATUS    : EXPLORING               ║
+╚══════════════════════════════════════╝
+```
 
-**Interests:** Software Development · Ethical Hacking · Networking · Game Development
-
-## Languages & Technologies
-
-**Programming Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-</p>
-
-**Frameworks & Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-</p>
+- 🎯 Interested in Software Engineering and System Development.
+- 🔐 Exploring Cybersecurity and Ethical Hacking.
+- 🌐 Interested in Networking and Web Development.
+- 🎮 Enjoy Game Development and RPG concepts.
+- 🚀 Always learning, experimenting, and building new things.
 
 ---
 
-## GitHub Activity
+## ⚡ POWER-UPS — TECH STACK
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9&icon_color=A78BFA&border_color=30363D">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&langs_count=8&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9&border_color=30363D">
-</p>
+**⌨️ Programming Languages**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ProxyNotFound&background=0D1117&border=30363D&ring=A78BFA&fire=67E8F9&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E">
-</p>
+![Python](https://img.shields.io/badge/Python-00F5D4?style=for-the-badge&logo=python&logoColor=111827)
+![Java](https://img.shields.io/badge/Java-FF6B35?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-4361EE?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![C++](https://img.shields.io/badge/C++-B5179E?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-<p align="center">
-  <sub>Always learning. Always building.</sub>
-</p>
+**🧩 Frameworks & Libraries**
+
+![Django](https://img.shields.io/badge/Django-00C896?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-00B4D8?style=for-the-badge&logo=react&logoColor=111827)
+![Vue.js](https://img.shields.io/badge/Vue.js-00D9A6?style=for-the-badge&logo=vuedotjs&logoColor=111827)
+![Nuxt](https://img.shields.io/badge/Nuxt-39D353?style=for-the-badge&logo=nuxt&logoColor=111827)
+![Next.js](https://img.shields.io/badge/Next.js-FFFFFF?style=for-the-badge&logo=nextdotjs&logoColor=111827)
+
+**🗄️ Databases**
+
+![MariaDB](https://img.shields.io/badge/MariaDB-FF6B35?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4361EE?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-39D353?style=for-the-badge&logo=mongodb&logoColor=111827)
+
+**🛠️ Tools & Platforms**
+
+![VS Code](https://img.shields.io/badge/VS_Code-4361EE?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-9D4EDD?style=for-the-badge&logo=google&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-FF006E?style=for-the-badge&logo=intellijidea&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-9D4EDD?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-00B4D8?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+---
+
+## 🏆 HIGH SCORE — FEATURED PROJECTS
+
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| 🟣 **Flowize** | Daily cashbook and financial management application. |
+| 🔵 **ASCEND** | Academic management and productivity system with RPG progression. |
+| 🟡 **ENIGMATA** | Universal RNG and probability analytics platform. |
+| 🌐 **BeaconWave** | Network performance and quality analyzer. |
+| 🟢 **QuizForge** | Arcade-based AI quiz game. |
+
+---
+
+## 📊 ARCADE SCOREBOARD
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF00FF&icon_color=00F5D4&text_color=FFFFFF)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F5D4&text_color=FFFFFF)
+
+---
+
+## 🌐 PLAYER CONNECTION
+
+[![GitHub](https://img.shields.io/badge/GitHub-PLAY_WITH_ME-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProxyNotFound)
+[![Email](https://img.shields.io/badge/Email-SEND_MESSAGE-FF006E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daffaarrazy2007@gmail.com)
+
+---
+
+```text
+╔══════════════════════════════════════╗
+║             GAME IN PROGRESS         ║
+║                                      ║
+║       LEARN  •  BUILD  •  REPEAT     ║
+║                                      ║
+║          INSERT COIN TO CONTINUE     ║
+╚══════════════════════════════════════╝
+```
+
+**Thanks for visiting my arcade. See you in the next commit!** 👾
