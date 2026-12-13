@@ -1,8 +1,4 @@
-![Arcade Neon Header](https://capsule-render.vercel.app/api?type=rect&color=0D0221&height=105&section=header&text=PROXYNOTFOUND&fontSize=38&fontColor=00F5FF&fontAlignY=52&stroke=FF00FF&strokeWidth=1)
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=14&duration=3000&pause=1500&color=FF4DFF&center=true&vCenter=true&width=420&height=28&lines=INSERT+COFFEE+TO+CONTINUE;BUILDING+THE+NEXT+LEVEL;CODE.+DEBUG.+REPEAT." alt="Arcade tagline">
-</p>
+![ProxyNotFound Arcade Logo](https://capsule-render.vercel.app/api?type=rect&height=120&color=0B0B18&text=ProxyNotFound&fontSize=38&fontColor=00F5FF&fontAlignY=48&desc=PLAYER%201%20%7C%20SOFTWARE%20DEVELOPER&descSize=10&descColor=FF4DFF&descAlignY=76&stroke=00F5FF&strokeWidth=1)
 
 <p align="center">
   <b>Muhammad Daffa' Arrazy</b><br>
@@ -13,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/ProxyNotFound">GitHub</a> ·
   <a href="mailto:daffaarrazy2007@gmail.com">Email</a>
-</p>
+</p>>
 
 ## Featured Projects
 
