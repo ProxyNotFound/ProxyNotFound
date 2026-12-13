@@ -1,4 +1,4 @@
-<h1 align="center">
+# <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=25&duration=2500&pause=1000&color=B026FF&center=true&vCenter=true&width=750&lines=%F0%9F%95%B9%EF%B8%8F+ProxyNotFound.exe" alt="ProxyNotFound.exe" />
 </h1>
 
@@ -48,6 +48,7 @@
 ![Java](https://img.shields.io/badge/Java-FF6B35?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4361EE?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![PHP](https://img.shields.io/badge/PHP-9B59B6?style=for-the-badge&logo=php&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-B5179E?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **🧩 Frameworks & UI Libraries**
@@ -71,6 +72,7 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-FF006E?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-9D4EDD?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-00B4D8?style=for-the-badge&logo=docker&logoColor=white)
+![Laragon](https://img.shields.io/badge/Laragon-8A2BE2?style=for-the-badge&logo=laragon&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ---
@@ -79,11 +81,12 @@
 
 | PROJECT | DESCRIPTION |
 |:---|:---|
-| 🟣 **Flowize** | Daily cashbook and financial management application. |
+| 🟢 **Flowize** | Daily cashbook and financial management application. |
 | 🔵 **ASCEND** | Academic management and productivity system with RPG progression. |
 | 🟡 **ENIGMATA** | Universal RNG and probability analytics platform. |
 | 🌐 **BeaconWave** | Network performance and quality analyzer. |
 | 🟢 **QuizForge** | Arcade-based AI quiz game. |
+| 🟣 **Orion RPG** | Single-player dungeon RPG featuring a hunter and challenging bosses. |
 
 ---
 
@@ -91,7 +94,7 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF00FF&icon_color=00F5D4&text_color=FFFFFF)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F5D4&text_color=FFFFFF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F5FF&text_color=FFFFFF)
 
 ---
 
