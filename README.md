@@ -1,3 +1,4 @@
+
 # <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=25&duration=2500&pause=1000&color=B026FF&center=true&vCenter=true&width=750&lines=%F0%9F%95%B9%EF%B8%8F+ProxyNotFound.exe" alt="ProxyNotFound.exe" />
 </h1>
@@ -83,10 +84,8 @@
 |:---|:---|
 | 🟢 **Flowize** | Daily cashbook and financial management application. |
 | 🔵 **ASCEND** | Academic management and productivity system with RPG progression. |
-| 🟡 **ENIGMATA** | Universal RNG and probability analytics platform. |
-| 🌐 **BeaconWave** | Network performance and quality analyzer. |
-| 🟢 **QuizForge** | Arcade-based AI quiz game. |
-| 🟣 **Orion RPG** | Single-player dungeon RPG featuring a hunter and challenging bosses. |
+| 🚑 **BEACON** | Web-based ambulance coordination and route optimization prototype. Manages emergency requests, prioritizes cases, assigns ambulances, and compares routes using travel time, simulated traffic, and road obstacles. Built with Django, PostgreSQL, Leaflet, Dijkstra, and Yen's K-Shortest Paths. |
+| 🎬 **Swinema** | Java Swing-based cinema ticket booking and management system. |
 
 ---
 
