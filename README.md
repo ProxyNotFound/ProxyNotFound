@@ -91,11 +91,10 @@
 
 ## 📊 GITHUB STATISTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF00FF&icon_color=00F5D4&text_color=FFFFFF)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ProxyNotFound&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF00FF&icon_color=00F5D4&text_color=FFFFFF)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F5FF&text_color=FFFFFF)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ProxyNotFound&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F5FF&text_color=FFFFFF)
 
----
 
 ## 🌐 GITHUB CONNECTION
 
